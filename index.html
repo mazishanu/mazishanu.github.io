@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mazeeda Alihassan Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a calm, exact personal portfolio for research and evaluation hiring managers
+   IDEA a Swiss transit timetable: every count of real people and projects hangs as a big numeral beside its line
+   PICTURE a unit chart: one mark per judge, student and project from her real work, grouped by case
+   COLOUR white ground, black ink, signal red for the units and key numerals, one grey; night #0e0e0e
+   TYPE Archivo expanded 800 for numerals and titles, Archivo for text
+   LAYOUT laptop: name across the top, unit chart full width beneath; cases as timetable rows with numerals in a wide left column. Phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--red:light-dark(#e4002b,#ff3b55);--grey:light-dark(#6b6b6b,#a3a3a3);--rule:light-dark(#111,#f2f2f2);--soft:light-dark(#ececec,#262626)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:4px solid var(--rule)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding:12px max(5vw,16px)}
+nav b{font-stretch:112%;font-weight:800;margin-right:auto}
+nav a{text-decoration:none;padding:6px 0;font-weight:500}
+nav a:hover,nav a:focus-visible{color:var(--red)}
+</style>
+<nav><div class="wrap"><b>Mazeeda Alihassan</b><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a href="https://www.linkedin.com/in/mazeeda">LinkedIn</a></div></nav>
+
+<style>
+.hero h1{font-size:clamp(36px,6vw,52px)}
+.hero .lead{font-size:clamp(17px,2vw,20px);max-width:62ch;margin:16px 0 0}
+.hero .meta{color:var(--grey);margin-top:10px}
+.units{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:40px;border-top:4px solid var(--rule);padding-top:24px}
+.unit .n{font-stretch:112%;font-weight:800;font-size:clamp(44px,6vw,72px);line-height:1;color:var(--red);font-variant-numeric:tabular-nums}
+.unit .l{font-weight:600;margin:6px 0 12px}
+.dots{display:flex;flex-wrap:wrap;gap:4px}
+.dots i{width:11px;height:11px;border-radius:50%;background:var(--red);opacity:0;animation:pop .4s ease forwards}
+.dots i.g{background:var(--ink)}
+@keyframes pop{to{opacity:1}}
+.unit .s{color:var(--grey);font-size:14px;margin-top:10px}
+@media(max-width:900px){.units{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.units{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero"><div class="wrap">
+<h1>Data and research analyst for education and evaluation</h1>
+<p class="lead">I design data collection tools, track performance and engagement, and turn results into reports people act on. Twelve years in education and academic research across Qatar and India, now at Carnegie Mellon University in Qatar.</p>
+<p class="meta">Doha, Qatar · M.Tech, Computer Science &amp; Engineering · Python, R, SQL, Excel</p>
+<div class="units" aria-label="People and projects behind this work, one mark each">
+<div class="unit"><div class="n">51</div><div class="l">judges on the live voting panel</div><div class="dots" data-n="51"></div><div class="s">49 voted · 5 teams · 100+ guests</div></div>
+<div class="unit"><div class="n">44</div><div class="l">students' assessment records</div><div class="dots" data-n="44"></div><div class="s">Course 67-382, Fall 2026</div></div>
+<div class="unit"><div class="n">27</div><div class="l">students tracked over 9 sprints</div><div class="dots" data-n="27"></div><div class="s">Course 67-373, in 8 teams</div></div>
+<div class="unit"><div class="n">60+</div><div class="l">student projects supervised</div><div class="dots" data-n="60"></div><div class="s">Lecturer, 2008 – 2022</div></div>
+</div>
+</div></header>
+
+<style>
+.sec-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 24px;border-bottom:4px solid var(--rule);padding-bottom:14px}
+.sec-h h2{font-size:clamp(30px,4vw,40px)}
+.sec-h p{margin:0;color:var(--grey);max-width:52ch}
+.case{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) minmax(0,1fr);gap:24px 36px;padding:32px 0;border-bottom:1px solid var(--rule)}
+.case .big{font-stretch:112%;font-weight:800;font-size:clamp(48px,6vw,80px);line-height:.95;color:var(--red)}
+.case .cap{color:var(--grey);font-size:14px;margin-top:6px}
+.case h3{font-size:clamp(22px,2.4vw,28px);margin-bottom:10px}
+.case .role{color:var(--grey);font-size:14px;margin-bottom:12px}
+.case p{margin:0 0 10px}
+.case ul{margin:0;padding-left:18px}
+.case li{margin-bottom:8px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{border:1px solid var(--rule);padding:3px 10px;font-size:13px;font-weight:600}
+.case.next .big{color:var(--grey)}
+@media(max-width:900px){.case{grid-template-columns:minmax(0,160px) minmax(0,1fr)}.case>ul{grid-column:2}}
+@media(max-width:600px){.case{grid-template-columns:minmax(0,1fr)}.case>ul{grid-column:auto}}
+</style>
+<section class="band" id="work"><div class="wrap">
+<div class="sec-h"><h2>Selected work</h2><p>Each case shows the data problem, what I built, and how I kept the numbers right.</p></div>
+
+<article class="case">
+<div><div class="big">51</div><div class="cap">judges on the panel; 49 votes (96%) checked before results</div></div>
+<div><h3>Demo Day: live voting and evaluation</h3><div class="role">Teaching Assistant, Information Systems · Carnegie Mellon University Qatar</div>
+<p>A 2.5-hour startup Demo Day for 5 student teams with 100+ guests needed live votes from a 51-judge panel counted correctly, in front of the audience. 49 judges voted.</p>
+<div class="tags"><span>Data collection</span><span>Data integrity</span><span>Survey design</span><span>Stakeholders</span></div></div>
+<ul>
+<li>Ran a live voting system with on-screen progress tracking, a paper-card backup route and CSV export of results.</li>
+<li>Checked ties, missing submissions and totals before announcing results, and blocked votes from outside the judging panel.</li>
+<li>Designed the post-event evaluation: a Google Form and a two-page paper version with 1–5 scales, multiple-choice and open questions, promoted with QR codes.</li>
+<li>Coordinated faculty, 5 student teams, judges, the sponsor (Qatar Business Men Association), IT and logistics.</li>
+</ul>
+</article>
+
+<article class="case">
+<div><div class="big">9</div><div class="cap">sprints of weekly team data</div></div>
+<div><h3>Sprint performance tracking</h3><div class="role">IS Consulting (67-373) · Carnegie Mellon University Qatar</div>
+<p>Built an Excel tracking system to follow 27 students across 8 project teams through a semester.</p>
+<div class="tags"><span>Performance data</span><span>Excel</span><span>Reporting</span></div></div>
+<ul>
+<li>Analyzed weekly performance data for every student and team, sprint by sprint.</li>
+<li>Summarized team trends and individual trajectories in a semester report and presentation used in final grading.</li>
+</ul>
+</article>
+
+<article class="case">
+<div><div class="big">44</div><div class="cap">students' records kept accurate and on time</div></div>
+<div><h3>Course assessment and engagement data</h3><div class="role">Digital Transformation, Strategy and Management (67-382) · Fall 2026</div>
+<p>Managed assessment records and applied rubrics for participation, peer review, presentations and written reports.</p>
+<div class="tags"><span>Evaluation instruments</span><span>Qualitative analysis</span><span>Data quality</span></div></div>
+<ul>
+<li>Tracked engagement and participation across the semester and prepared performance summaries for the instructor.</li>
+<li>Led two Course Assistants on shared grading standards so the data stayed consistent.</li>
+<li>Supported planning and evaluation of an AI tutoring kiosk pilot built from a student capstone project.</li>
+</ul>
+</article>
+
+<article class="case">
+<div><div class="big">2</div><div class="cap">internships won for lab assistants</div></div>
+<div><h3>iX Lab research projects with partners</h3><div class="role">iX Lab Supervisor, Information Systems Department · Carnegie Mellon University Qatar</div>
+<p>Supervise lab assistants on faculty-assigned emerging-technology research.</p>
+<div class="tags"><span>Partner liaison</span><span>Research projects</span><span>AI and VR</span></div></div>
+<ul>
+<li>Coordinated an immersive/VR project with Qatar Museums, including an artist-led session; the exit presentation led to two internship placements.</li>
+<li>Guided AI persona prototypes for Visit Qatar tourism use cases and for e-commerce sales assistants.</li>
+</ul>
+</article>
+
+<article class="case">
+<div><div class="big">3</div><div class="cap">research papers contributed to</div></div>
+<div><h3>Research: AI for phishing detection</h3><div class="role">Research Assistant · Carnegie Mellon University Qatar · 2025</div>
+<p>Literature reviews, a Python prototype and academic writing on AI in cybersecurity.</p>
+<div class="tags"><span>Literature review</span><span>Python</span><span>Academic writing</span></div></div>
+<ul>
+<li>Contributed to papers submitted or prepared for ECIS 2026, ACM MM 2026 and arXiv.</li>
+<li>Peer reviewer for Computers &amp; Electrical Engineering, an Elsevier journal.</li>
+<li>The work led to OMeShield, a phishing-detection venture in MCIT's IdeaCamp program.</li>
+</ul>
+</article>
+
+<article class="case">
+<div><div class="big">124</div><div class="cap">valid survey responses analyzed</div></div>
+<div><h3>OMeShield: bilingual customer survey and prototype evaluation</h3><div class="role">Co-Founder · Digital Incubation Center, Ministry of Communications and IT · 2026</div>
+<p>Research to learn how people in Qatar meet scams and phishing, and what would make them trust a protection app.</p>
+<div class="tags"><span>Survey design</span><span>Thematic coding</span><span>Data audit</span><span>Evaluation design</span></div></div>
+<ul>
+<li>Built an interview guide and an 11-response pilot, then a bilingual English–Arabic survey shared through WhatsApp groups, LinkedIn and Reddit.</li>
+<li>Analyzed exposure by channel, trust factors, willingness to pay and price points; coded open-text answers into themes, and reported the limits of a self-selected sample.</li>
+<li>Audited the data row by row before reporting: removed an invalid response, reconciled the row count and corrected headline percentages.</li>
+<li>Evaluated the prototype on 25 phishing and 25 legitimate cases, with detection and false-alarm rates per channel and success criteria set before testing.</li>
+</ul>
+</article>
+
+<article class="case next">
+<div><div class="big">Next</div><div class="cap">in progress</div></div>
+<div><h3>Mixed-methods evaluation in SPSS and MAXQDA</h3><div class="role">Self-directed project · 2026</div>
+<p>A short evaluation report combining survey statistics with coded open-ended responses. The report will be posted here when it is finished.</p>
+<div class="tags"><span>SPSS</span><span>MAXQDA</span><span>Mixed methods</span></div></div>
+<ul>
+<li>Quantitative: descriptive statistics, group comparisons, regression and reliability analysis.</li>
+<li>Qualitative: codebook, themes and a findings summary.</li>
+</ul>
+</article>
+</div></section>
+
+<style>
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px;margin-top:8px}
+.skill{border-bottom:1px solid var(--rule);padding:18px 0}
+.skill h3{font-size:18px;margin-bottom:6px;font-stretch:100%}
+.skill p{margin:0;color:var(--grey)}
+@media(max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="skills" style="background:var(--soft)"><div class="wrap">
+<div class="sec-h"><h2>Skills</h2><p>Tools I use in real work today.</p></div>
+<div class="grid3">
+<div class="skill"><h3>Quantitative analysis</h3><p>Python (Pandas, NumPy), R, Excel; descriptive statistics, trend analysis, predictive modeling</p></div>
+<div class="skill"><h3>Research and evaluation</h3><p>Survey and evaluation design, literature reviews, rubric-based assessment, quality assurance</p></div>
+<div class="skill"><h3>Data management</h3><p>SQL, PostgreSQL, NoSQL; database design, validation and secure storage</p></div>
+<div class="skill"><h3>Reporting</h3><p>Research reports, performance summaries, live results screens, presentations and proposals</p></div>
+<div class="skill"><h3>Stakeholder work</h3><p>Faculty, students, sponsors and partners including Qatar Museums and MCIT</p></div>
+<div class="skill"><h3>Delivery</h3><p>Project and time management, Agile, Microsoft Office</p></div>
+</div>
+</div></section>
+
+<style>
+.tt{width:100%;border-collapse:collapse;margin-top:8px}
+.tt td{padding:14px 12px 14px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.tt td:first-child{font-weight:800;font-stretch:112%;white-space:nowrap;width:1%;padding-right:28px;font-variant-numeric:tabular-nums}
+.tt .o{color:var(--grey)}
+@media(max-width:600px){.tt td{display:block;padding:2px 0;border:0}.tt tr{display:block;padding:12px 0;border-bottom:1px solid var(--rule)}}
+</style>
+<section class="band" id="experience"><div class="wrap">
+<div class="sec-h"><h2>Experience</h2><p>Newest first.</p></div>
+<table class="tt"><tbody>
+<tr><td>2026 – now</td><td><b>Teaching Assistant, Information Systems</b><div class="o">Carnegie Mellon University Qatar, Doha</div></td></tr>
+<tr><td>2026 – now</td><td><b>iX Lab Supervisor, Information Systems Department</b><div class="o">Carnegie Mellon University Qatar, Doha</div></td></tr>
+<tr><td>2026 – now</td><td><b>Co-Founder, OMeShield</b><div class="o">IdeaCamp, Digital Incubation Center (MCIT), Doha</div></td></tr>
+<tr><td>2025</td><td><b>Research Assistant</b><div class="o">Carnegie Mellon University Qatar, Doha</div></td></tr>
+<tr><td>2023 – 2025</td><td><b>IT Trainer and Technical Instructor (freelance)</b><div class="o">Qatar University and Trent University students, Doha</div></td></tr>
+<tr><td>2022 – 2023</td><td><b>Project Manager</b><div class="o">Bassam Infotech LLP, Calicut, India</div></td></tr>
+<tr><td>2008 – 2022</td><td><b>Lecturer, Computer Science</b><div class="o">HHM JDT Islam Polytechnic College, Kerala, India · study leave 2019 – 2021 for M.Tech · led the Internal Quality Assurance Cell</div></td></tr>
+<tr><td>2021</td><td><b>M.Tech, Computer Science &amp; Engineering</b><div class="o">College of Engineering, Trivandrum · CGPA 8.93/10</div></td></tr>
+</tbody></table>
+</div></section>
+
+<style>
+footer{background:var(--ink);color:var(--bg)}
+footer h2{font-size:clamp(30px,4vw,44px)}
+footer p{max-width:60ch}
+footer .mail{font-stretch:112%;font-weight:800;font-size:clamp(20px,3vw,28px);overflow-wrap:anywhere;color:var(--bg)}
+footer .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:12px}
+footer button{font:inherit;font-weight:700;min-height:44px;padding:0 18px;border:2px solid var(--bg);background:transparent;color:var(--bg);cursor:pointer}
+footer button:hover,footer button:focus-visible{background:var(--red);border-color:var(--red)}
+</style>
+<footer class="band" id="contact"><div class="wrap">
+<h2>Let's talk about your data</h2>
+<p>Open to research, evaluation and data analytics roles in Doha.</p>
+<div class="row"><a class="mail" href="mailto:mazeeda.qr@gmail.com">mazeeda.qr@gmail.com</a><button type="button" id="copy">Copy email</button></div>
+<p class="row"><a class="mail" href="https://www.linkedin.com/in/mazeeda">linkedin.com/in/mazeeda</a></p>
+</div></footer>
+
+<script>
+{
+const dots=document.querySelectorAll('.dots');
+dots.forEach(d=>{
+  const n=+d.dataset.n, g=+(d.dataset.g||0);
+  d.innerHTML=Array.from({length:n},(_,i)=>`<i${g&&i%Math.ceil(n/g)===0?' class="g"':''} style="animation-delay:${i*12}ms"></i>`).join('');
+});
+const b=document.getElementById('copy');
+b.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('mazeeda.qr@gmail.com');b.textContent='Copied';}
+  catch(e){b.textContent='Select the address to copy';}
+  setTimeout(()=>{b.textContent='Copy email'},2000);
+});
+}
+</script>
+</body>
+</html>
